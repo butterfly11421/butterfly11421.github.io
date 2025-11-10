@@ -312,9 +312,16 @@ a:hover {
   padding-left: 10px;
 }
 
-.skills-group {
-  margin-bottom: 15px;
+.skills-group a {
+  font-size: 13px; /* Smaller font size */
+  margin-bottom: 12px; /* Increase the margin for spacing */
 }
+
+.skills-group a:hover {
+  text-decoration: underline;
+  font-size: 13px; /* Ensure the font size remains consistent on hover */
+}
+
 
 .skills-group h3 {
   font-size: 15px;
