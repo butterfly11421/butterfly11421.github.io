@@ -1,0 +1,756 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: #1f2937;
+  margin: 0;
+  line-height: 1.6;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  display: flex;
+  align-items: center; /* vertically center image and text */
+  justify-content: flex-start;
+  max-width: 1600px;
+  margin: 50px auto;
+  padding: 0 20px;
+  gap: 40px;
+}
+
+/* Main Profile */
+.profile-main {
+  flex: 1;
+}
+
+.profile-header h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.verified {
+  color: #00a65a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.profile-role {
+  font-size: 16px;
+  color: #4b5563;
+  margin: 6px 0;
+}
+
+.profile-meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Tags */
+.expertise-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #f9fafb;
+}
+
+/* Bio */
+.bio {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  font-size: 15px;
+  color: #374151;
+}
+
+/* Section Titles */
+.exp-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.exp-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.5;
+}
+
+/* Experience Items */
+.experience-item {
+  margin-bottom: 30px;
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid #0077cc;
+}
+
+.experience-item::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 5px;
+  width: 10px;
+  height: 10px;
+  background: #0077cc;
+  border-radius: 50%;
+}
+
+.job-title {
+  font-weight: 600;
+}
+
+.job-company {
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.job-dates {
+  float: right;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.job-description {
+  margin-top: 8px;
+  color: #374151;
+  font-size: 15px;
+}
+
+/* Modern Experience / Portfolio Section */
+.experience-section {
+  margin-top: 30px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Make Project Highlights use the same vertical timeline style */
+.experience-item.modern {
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid #0077cc; /* same vertical line color */
+  margin-bottom: 40px;
+}
+
+/* Add circular dot to match Work Experience style */
+.experience-item.modern::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 5px;
+  width: 10px;
+  height: 10px;
+  background: #0077cc;
+  border-radius: 50%;
+}
+
+.exp-icon {
+  flex: 0 0 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e5f1ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #0077cc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.exp-content {
+  flex: 1;
+  background: #fff;
+}
+
+.exp-content h3 {
+  font-size: 18px;
+  color: #1f2937;
+  margin: 0 0 4px;
+}
+
+.exp-meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.exp-content p {
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+.exp-content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0077cc;
+}
+
+.exp-content ul {
+  margin: 0 0 10px 18px;
+  color: #374151;
+  font-size: 14px;
+}
+
+.exp-content ul li {
+  margin-bottom: 4px;
+  list-style-type: disc;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags span {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #334155;
+}
+
+/* Connector line for modern layout */
+.experience-item.modern::before {
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 50px;
+  bottom: -30px;
+  width: 2px;
+  background: #e5e7eb;
+}
+
+.experience-item.modern:last-child::before {
+  display: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+  .experience-item.modern {
+    flex-direction: column;
+  }
+
+  .exp-meta {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .experience-item.modern::before {
+    left: 40px;
+  }
+}
+
+/* Right-side project image */
+.experience-item.modern {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.exp-image {
+  flex: 0 0 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exp-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+/* Responsive stacking for small screens */
+@media (max-width: 900px) {
+  .experience-item.modern {
+    flex-direction: column;
+  }
+
+  .exp-image {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+/* Skills Section */
+.skills-detailed {
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+.skills-group {
+  margin-bottom: 15px;
+}
+
+.skills-group h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0077cc;
+  margin-bottom: 4px;
+}
+
+.skills-group p {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- Navigation Bar with Same Page Margins --- */
+/* --- Blue Navigation Bar --- */
+.top-nav {
+  position: sticky;
+  top: 0;
+  background: #0077cc; /* blue bar color */
+  padding: 12px 0;
+  display: flex;
+  justify-content: center;
+  border-bottom: none;
+  z-index: 1000;
+  font-family: "Inter", sans-serif;
+}
+
+/* Inner alignment container */
+.nav-inner {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Left-side text (replaces logo) */
+.nav-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Right-side buttons */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-right button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 0;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-right button:hover {
+  opacity: 0.8;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* Responsive layout */
+@media (max-width: 800px) {
+  .top-nav {
+    flex-direction: column;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 8px;
+  }
+}
+
+/* Prevent section titles from hiding behind sticky nav */
+[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Lightbox overlay */
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Image in lightbox */
+.lightbox-img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Navigation buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.prev-btn {
+  left: 5%;
+}
+
+.next-btn {
+  right: 5%;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #ff5555;
+}
+
+/* Main container for header */
+.profile-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+/* Left column (photo) */
+.profile-left {
+  flex: 0 0 180px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Right column (info + tags) */
+.profile-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Top info section */
+.profile-info h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.verified {
+  color: #00a65a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.profile-role {
+  font-size: 16px;
+  color: #4b5563;
+  margin: 6px 0;
+}
+
+.profile-meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Bottom skills/tags section */
+.expertise-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #f9fafb;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 800px) {
+  .profile-header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-left {
+    margin-bottom: 15px;
+  }
+
+  .profile-right {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* Inline logo style for experience section */
+.experience-item.inline-logo {
+  margin-bottom: 20px;
+}
+
+.exp-content {
+  position: relative;
+}
+
+.exp-logo {
+  float: left; /* allows text to wrap around image */
+  width: 250px; /* adjust size as needed */
+  height: 150px;
+  margin: 10px 40px 20px 40px; /* spacing around logo */
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  object-fit: contain;
+}
+
+/* List formatting */
+.job-description ul {
+  list-style-type: disc;
+  margin-left: 22px;
+  color: #374151;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Clear float at the end so next section starts correctly */
+.job-description::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.skills-group a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.skills-group a:hover {
+  text-decoration: underline;
+}
+
+/* --- Unified friendly style for Technical Skills & Education sections --- */
+
+/* Title (summary) */
+summary {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  cursor: pointer;
+  outline: none;
+  padding: 8px 0;
+}
+
+/* Active/open section */
+details[open] summary {
+  color: #0077cc;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 8px;
+}
+
+/* Inner content box */
+.skills-detailed {
+  margin-top: 15px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px 25px;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.03);
+}
+
+/* Skill groups */
+.skills-group {
+  margin-bottom: 20px;
+}
+
+.skills-group h3 {
+  color: #0077cc;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.skills-group p {
+  color: #374151;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Links */
+.skills-group a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.skills-group a:hover {
+  text-decoration: underline;
+  color: #005fa3;
+}
+
+/* Add gentle transition for opening/closing */
+details {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Intro video overlay */
+.intro-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+.intro-overlay video {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* Mobile navigation dropdown */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.menu-items {
+  display: flex;
+  gap: 28px;
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 6px 14px;
+    cursor: pointer;
+    margin-right: 20px;
+  }
+
+  .menu-items {
+    display: none;
+    flex-direction: column;
+    background: #0077cc;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .menu-items.show {
+    display: flex;
+  }
+
+  .menu-items button {
+    color: #fff;
+    font-size: 15px;
+    border: none;
+    background: none;
+    text-align: left;
+    padding: 8px 0;
+    cursor: pointer;
+  }
+
+  .menu-items button:hover {
+    opacity: 0.8;
+  }
+}
+@media (min-width: 801px) {
+  .menu-toggle {
+    display: none !important; /* Hide Fast Go on desktop */
+  }
+}
