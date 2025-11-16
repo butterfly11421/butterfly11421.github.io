@@ -2,8 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alden Blake – Senior Embedded Systems Engineer</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <title>Max Halper – Senior Embedded Systems Engineer</title>
     <link rel="stylesheet" href="style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -11,27 +14,25 @@
     />
   </head>
 
-  <!-- Intro Video Overlay -->
-  <div id="intro-video-overlay" class="intro-overlay">
-    <video id="intro-video" autoplay muted playsinline>
-      <source src="src_video/intro.mp4" type="video/mp4" />
-      Your browser does not support the video tag.
-    </video>
-  </div>
-
   <body>
     <nav class="top-nav">
       <div class="nav-inner">
         <div class="nav-left">
-          <span class="nav-title">Alden Blake</span>
+          <button
+            class="nav-title"
+            type="button"
+            onclick="scrollToSection('about')"
+          >
+            Max Halper
+          </button>
         </div>
+        <div class="mobile-menu-btn">☰</div>
 
         <div class="nav-right">
-          <button class="menu-toggle">Fast Go ☰</button>
           <div class="menu-items">
             <button onclick="scrollToSection('about')">About</button>
             <button onclick="scrollToSection('work')">Work Experience</button>
-            <button onclick="scrollToSection('Project Highlights')">
+            <button onclick="scrollToSection('highlights')">
               Project Highlights
             </button>
             <button onclick="scrollToSection('skills')">
@@ -42,164 +43,117 @@
             </button>
           </div>
         </div>
+        <div id="mobileMenu" class="mobile-menu">
+          <button onclick="scrollToSection('about')">About</button>
+          <button onclick="scrollToSection('work')">Work Experience</button>
+          <button onclick="scrollToSection('highlights')">
+            Project Highlights
+          </button>
+          <button onclick="scrollToSection('skills')">Technical Skills</button>
+          <button onclick="scrollToSection('education')">
+            Education & Certifications
+          </button>
+        </div>
       </div>
     </nav>
 
     <div class="container">
-      <!-- Main Content -->
-      <section id="about" class="profile-main">
+      <section id="about">
         <div class="profile-header">
-          <!-- Left column: profile image -->
           <div class="profile-left">
-            <img
-              src="src_img/mine.png"
-              alt="Alden Blake Photo"
-              class="profile-photo"
-            />
+            <img src="src_img/me.png" alt="me" class="profile-photo" />
           </div>
 
-          <!-- Right column: description (top) + skills (bottom) -->
           <div class="profile-right">
             <div class="profile-info">
-              <h1>Alden Blake</h1>
-              <div class="verified">Senior Embedded Systems Engineering</div>
+              <h1>Max Halper</h1>
+              <div class="verified">Senior Embedded System Engineer</div>
               <div class="bio">
-                I am always dedicated to offering helpful, friendly, and
-                professional support to customers. Whether assisting with system
-                optimizations, solving complex technical challenges, or guiding
-                customers through system integration, I am committed to
-                providing tailored support that ensures the success of every
-                project.
+                As a Senior Embedded System Engineer with over 11+ years of
+                experience, I specialize in designing and implementing embedded
+                systems for diverse industrial applications from firmware
+                development to AI-driven automation. <br />Initially focused on
+                STM32 and Arduino platforms, my expertise expanded to industrial
+                automation where I integrated advanced PLCs and edge solutions
+                to streamline manufacturing processes. In my current role, I
+                lead the integration of AI/ML into embedded platforms utilizing
+                NVIDIA Jetson for real-time video processing in robotics and
+                automation. <br />I excel in unifying hardware, firmware and AI
+                algorithms to deliver efficient, scalable, and reliable systems
+                that enhance performance and drive automation across industries.
               </div>
             </div>
 
             <div class="expertise-tags">
-              <div class="tag">Embedded Systems</div>
-              <div class="tag">NVIDIA Jetson</div>
-              <div class="tag">ARM Cortex</div>
-              <div class="tag">Arduino</div>
               <div class="tag">Embedded Linux</div>
-              <div class="tag">Embedded C/C++</div>
-              <div class="tag">Python</div>
-              <div class="tag">Memory Management</div>
+              <div class="tag">NVIDIA Jetson</div>
+              <div class="tag">AI Vision</div>
               <div class="tag">GStreamer</div>
               <div class="tag">DeepStream SDK</div>
               <div class="tag">TensorRT</div>
-              <div class="tag">AI Vision</div>
               <div class="tag">Edge Computing</div>
-              <div class="tag">Kernel Tuning</div>
-              <div class="tag">BSP Customization</div>
+              <div class="tag">PLC</div>
               <div class="tag">Multi-Sensor Synchronization</div>
-              <div class="tag">Hardware Debugging</div>
-              <div class="tag">PLC Integration</div>
+              <div class="tag">BSP Customization</div>
+              <div class="tag">Memory Management</div>
+              <div class="tag">Arduino</div>
+              <div class="tag">ARM Cortex</div>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="bio">
-          As a Senior Embedded System Engineer with over 11+ years of
-          experience, I specialize in designing and implementing embedded
-          systems for diverse industrial applications, from firmware development
-          to AI-driven automation. Initially focused on STM32 and Arduino
-          platforms, my expertise expanded to industrial automation, where I
-          integrated advanced PLCs and edge solutions to streamline
-          manufacturing processes. In my current role, I lead the integration of
-          AI/ML into embedded platforms, utilizing NVIDIA Jetson for real-time
-          video processing in robotics and automation. I excel in unifying
-          hardware, firmware, and AI algorithms to deliver efficient, scalable,
-          and reliable systems that enhance performance and drive automation
-          across industries.
-        </div>
-
-        <!-- Work Experience -->
-        <h2 id="work" class="exp-title">Work Experience</h2>
-        <p class="exp-subtitle">
-          Over 11 years of embedded systems, AI vision, and industrial
-          automation experience across multiple companies and sectors.
-        </p>
-
+      <section id="work">
+        <h2 class="exp-title">Work Experience</h2>
         <div class="experience-item inline-logo">
           <div class="exp-content">
-            <h3>Senior Embedded System Engineer | RidgeRun</h3>
+            <h3>Senior Embedded System Engineer, RidgeRun</h3>
             <div class="exp-meta">
               <span>Austin, TX</span>
               <span>2019 – 2025</span>
             </div>
 
-            <div class="job-description">
-              <img
-                src="src_img/company_RidgeRun.png"
-                alt="RidgeRun Logo"
-                class="exp-logo"
-              />
-
+            <div class="description">
               <ul>
                 <li>
-                  Managed the development cycle of Jetson-based AI vision
-                  systems, overseeing hardware integration and ensuring systems
-                  met the requirements for industrial automation and robotics,
-                  with a focus on remote collaboration and deployment.
+                  <strong>Managed</strong> the development cycle for hardware
+                  integration and industrial automation of a Jetson-based AI
+                  vision system.
                 </li>
                 <li>
-                  Designed and maintained multimedia pipelines using GStreamer
-                  and DeepStream SDK for real-time video analytics, camera
-                  streaming, and data processing, optimizing both hardware and
-                  software components.
+                  <strong>Implemented</strong> efficient frame buffering in the
+                  Linux kernel for the Jetson platform to reduce system latency
+                  and improve processing speed.
                 </li>
                 <li>
-                  Collaborated with AI model optimization teams to deploy deep
-                  learning inference models through TensorRT, accelerating
-                  robotic perception and enhancing edge computing capabilities.
+                  <strong>Collaborated</strong> with the AI model optimization
+                  engineer to deploy deep learning inference models using
+                  TensorRT and enhance the object detection and classification
+                  accuracy.
                 </li>
                 <li>
-                  Customized the Linux kernel and BSP layers for Jetson
-                  platforms to enable multi-sensor synchronization, DMA data
-                  transfer, and efficient frame buffering, reducing system
-                  latency and improving processing speed.
+                  <strong>Worked</strong> with hardware engineers to synchronize
+                  camera interface timing for frame capture and optimize
+                  performance in various lighting and vibration conditions.
                 </li>
                 <li>
-                  Developed and integrated Embedded Linux solutions to optimize
-                  system performance, focusing on memory management and process
-                  scheduling for real-time video processing.
+                  <strong>Integrated</strong> industrial communication protocols
+                  such as Modbus and EtherCAT between the AI edge device and
+                  factory networks.
                 </li>
                 <li>
-                  Created custom debugging tools and performance profiling
-                  utilities to trace pipeline latency, identify GPU scheduling
-                  bottlenecks, and provide real-time feedback for system
-                  optimization.
+                  <strong>Created</strong> automated scripts for system testing,
+                  deployment and remote updates across distributed Jetson
+                  devices.
                 </li>
                 <li>
-                  Worked with hardware engineers to align camera interface
-                  timing with frame-capture precision, optimizing performance
-                  under varying lighting and vibration conditions critical for
-                  industrial use.
+                  <strong>Provided</strong> support for installation, system
+                  validation and long-term stability in industrial environments.
                 </li>
                 <li>
-                  Conducted image pipeline profiling to improve thermal behavior
-                  and maintain consistent performance during sustained
-                  workloads, ensuring reliability in harsh environments.
-                </li>
-                <li>
-                  Developed a modular configuration framework allowing clients
-                  to tune AI pipeline parameters dynamically without
-                  recompilation, significantly enhancing system flexibility and
-                  usability.
-                </li>
-                <li>
-                  Authored detailed technical documentation for camera-stream
-                  configurations, debugging processes, and deployment
-                  checklists, aiding both internal teams and clients in
-                  maintaining and expanding systems.
-                </li>
-                <li>
-                  Provided on-site engineering support for system bring-up,
-                  stability validation, and troubleshooting, ensuring smooth
-                  deployment of complex AI-driven systems.
-                </li>
-                <li>
-                  Achieved a measurable 10% reduction in frame latency after
-                  iterative kernel optimization, GPU memory tuning, and
-                  system-level performance improvements.
+                  <strong>Contributed</strong> to documentation and internal
+                  knowledge bases to streamline future Jetson platform
+                  deployments for industrial AI vision projects.
                 </li>
               </ul>
             </div>
@@ -208,68 +162,56 @@
 
         <div class="experience-item inline-logo">
           <div class="exp-content">
-            <div class="job-title">
-              Embedded System Engineer | Advantech USA
-            </div>
+            <h3>Embedded System Engineer, Advantech USA</h3>
             <div class="exp-meta">
               <span>Irvine, CA</span>
               <span>2016 – 2019</span>
             </div>
 
-            <div class="job-description">
-              <img
-                src="src_img/company_Advantech.png"
-                alt="Advantech Logo"
-                class="exp-logo"
-              />
-
+            <div class="description">
               <ul>
                 <li>
-                  Developed embedded firmware for industrial controllers and
-                  data acquisition platforms, focusing on seamless integration
-                  with PLC systems.
+                  <strong>Integrated</strong> industrial protocols such as
+                  Modbus and EtherCAT to ensure efficient communication with
+                  industrial controllers.
                 </li>
                 <li>
-                  Designed and implemented edge computing solutions to optimize
-                  workflow automation in manufacturing environments.
+                  <strong>Focused</strong> on real-time industrial data
+                  acquisition and monitoring and improve communication
+                  reliability and minimizing data latency.
                 </li>
                 <li>
-                  Contributed to the development of scalable systems for
-                  real-time industrial data collection and monitoring.
+                  <strong>Participated</strong> in the design and implementation
+                  of edge computing solutions to optimize workflow automation
+                  and predictive maintenance in manufacturing environments.
                 </li>
                 <li>
-                  Worked on integrating industrial communication protocols such
-                  as Modbus, Ethernet/IP, and OPC UA for efficient communication
-                  between machines and controllers.
+                  <strong>Developed</strong> and configured data gateways for
+                  interaction between current system and modern platforms.
                 </li>
                 <li>
-                  Led the design and deployment of embedded systems for remote
-                  monitoring and control of industrial equipment, enhancing
-                  operational efficiency.
+                  <strong>Supported</strong> system integration with existing
+                  production lines enabling data-driven process optimization.
                 </li>
                 <li>
-                  Collaborated with cross-functional teams to deliver customized
-                  solutions that aligned with specific industrial automation
-                  needs.
+                  <strong>Participated</strong> in research for firmware
+                  upgrading and system performance according to industry
+                  standards.
                 </li>
                 <li>
-                  Supported system integration with existing production lines to
-                  enable data-driven decision-making and real-time process
-                  optimization.
+                  <strong>Collaborated</strong> with hardware and firmware
+                  engineer to debug low level communication issues and enhance
+                  protocol efficiency.
                 </li>
                 <li>
-                  Implemented solutions for seamless connectivity between
-                  embedded edge devices and cloud platforms, facilitating
-                  predictive maintenance and automation.
+                  <strong>Checked</strong> out system stability and performance
+                  through strict hardware testing and verification in industrial
+                  environments.
                 </li>
                 <li>
-                  Assisted in automating firmware updates and system
-                  configurations to streamline long-term maintenance and reduce
-                  downtime.
-                </li>
-                <li>
-                  Ensured system reliability and performance through rigorous
-                  testing and validation in live industrial environments.
+                  <strong>Provided</strong> technical support and
+                  troubleshooting during system deployment to solve reliable
+                  integration and minimal downtime.
                 </li>
               </ul>
             </div>
@@ -278,461 +220,432 @@
 
         <div class="experience-item inline-logo">
           <div class="exp-content">
-            <div class="job-title">Embedded Engineer | Indesign LLC</div>
+            <h3>Embedded Engineer, Indesign LLC</h3>
             <div class="exp-meta">
               <span>Indianapolis, IN</span>
               <span>2014 – 2015</span>
             </div>
 
-            <div class="job-description">
-              <img
-                src="src_img/company_Indesign.png"
-                alt="Indesign LLC Logo"
-                class="exp-logo"
-              />
-
+            <div class="description">
               <ul>
                 <li>
-                  Assisted in the development of low-level firmware for embedded
-                  control systems, focusing on firmware integration and
-                  collaboration with hardware engineers to define pin mappings
-                  and communication protocols.
+                  <strong>Implemented</strong> serial communication protocols
+                  like UART, I2C and SPI for efficient interaction between
+                  peripheral devices to ensure the stable data transmission and
+                  precise system synchronization.
                 </li>
                 <li>
-                  Implemented serial communication protocols (UART, SPI, I²C) to
-                  facilitate efficient coordination between peripheral devices,
-                  ensuring reliable data transfer and system synchronization.
+                  <strong>Designed</strong> and verified communication
+                  interfaces research into industrial communication protocols
+                  with industrial modules.
                 </li>
                 <li>
-                  Participated in testing and validation of communication
-                  interfaces using oscilloscopes and logic analyzers, ensuring
-                  data integrity and system stability.
+                  <strong>Enhanced</strong> the integration of various
+                  industrial components including sensors, actuators, and
+                  controllers with embedded systems to improve interaction.
                 </li>
                 <li>
-                  Developed diagnostic routines for memory and I/O validation,
-                  optimizing the prototype phase and reducing debugging time.
+                  <strong>Tested</strong> communication interfaces using
+                  oscilloscopes and logic analyzers to ensure signal integrity.
                 </li>
                 <li>
-                  Collaborated with hardware teams to address early-stage power
-                  anomalies, ensuring efficient operation of embedded systems in
-                  power-constrained environments.
+                  <strong>Optimized</strong> memory allocation and implemented
+                  efficient memory management logic to enhance system stability
+                  and runtime performance.
                 </li>
                 <li>
-                  Focused on improving the integration of embedded devices with
-                  industrial components, including PLCs, sensors, and actuators,
-                  to enable seamless communication and enhance overall
-                  automation efficiency.
+                  <strong>Increased</strong> communication processing efficiency
+                  through program level optimization for STM32 or Arduino
+                  microprocessors.
                 </li>
                 <li>
-                  Supported firmware upgrades and maintenance to ensure smooth
-                  communication between embedded devices and industrial control
-                  systems.
-                </li>
-                <li>
-                  Contributed to the design of flexible hardware configurations,
-                  enabling faster integration and future upgrades of embedded
-                  systems within industrial environments.
-                </li>
-                <li>
-                  Worked closely with cross-functional teams to ensure alignment
-                  between firmware development, hardware specifications, and
-                  system requirements, achieving successful product deployment
-                  on schedule.
+                  <strong>Collaborated</strong> with functional hardware and
+                  firmware engineer to align firmware development with system
+                  requirements and support smooth product releases.
                 </li>
               </ul>
             </div>
           </div>
         </div>
+      </section>
 
-        <!-- Project Highlights -->
-        <section class="exp-section">
-          <h2 id="Project Highlights" class="exp-title">Project Highlights</h2>
-          <p class="exp-subtitle">
-            A proven record of delivering high-performance embedded, AI, and
-            industrial automation systems across global manufacturing and
-            robotics applications.
-          </p>
-
-          <!-- Project 1 -->
-          <div class="experience-item modern">
-            <div class="exp-content">
-              <h3>Jetson-Based AI Vision Platform for Industrial Robotics</h3>
-              <div class="exp-meta">
-                <span><strong>RidgeRun</strong> · Remote (Austin, TX)</span>
-                <span>Nov 2019 – Oct 2025</span>
+      <section id="highlights">
+        <h2 class="exp-title">Project Highlights</h2>
+        <div class="experience-item inline-logo">
+          <div class="exp-content">
+            <h3>Jetson Based AI Vision Platform</h3>
+            <div class="highlight-row">
+              <div class="exp-image">
+                <img
+                  src="src_img/project1.png"
+                  alt="AI Vision Project Image"
+                  class="highlight-img"
+                />
               </div>
               <p>
-                Led the development of NVIDIA Jetson–based AI vision systems for
+                Led the development of NVIDIA Jetson based AI vision systems for
                 industrial robotics and automation. Designed and optimized
                 real-time video processing pipelines using GStreamer and
                 DeepStream SDK, integrating multi-camera configurations for
-                robotic inspection tasks. Customized Linux kernel and BSP layers
-                for DMA data transfer, GPU memory management, and multi-sensor
-                synchronization to achieve low latency. Deployed
-                TensorRT-optimized deep learning models to enhance robotic
-                perception and enable real-time defect detection in harsh
+                robotic inspection tasks. <br />Customized Linux kernel and BSP
+                layers for DMA data transfer, GPU memory management and
+                multi-sensor synchronization to achieve low latency. Deployed
+                TensorRT optimized deep learning models to enhance robotic
+                perception and enable real-time defect detection in various
                 factory environments.
               </p>
-              <h4>Key Achievements:</h4>
-              <ul>
-                <li>
-                  Achieved low latency reduction through GPU scheduling
-                  optimization and kernel-level tuning.
-                </li>
-                <li>
-                  Improved frame synchronization precision across multi-camera
-                  pipelines using DMA and PTP timestamp alignment.
-                </li>
-                <li>
-                  Developed modular AI configuration framework enabling dynamic
-                  pipeline parameter tuning without recompilation.
-                </li>
-                <li>
-                  Created diagnostic utilities for GPU profiling and real-time
-                  latency tracing, enhancing deployment reliability.
-                </li>
-                <li>
-                  Authored detailed system integration documentation and
-                  deployment guides for global industrial clients.
-                </li>
-              </ul>
-              <div class="tags">
-                <span>NVIDIA Jetson Orin / Xavier</span>
-                <span>GStreamer</span>
-                <span>DeepStream SDK</span>
-                <span>TensorRT</span>
-                <span>CUDA</span>
-                <span>Embedded Linux</span>
-                <span>BSP Customization</span>
-                <span>Edge AI</span>
-                <span>Real-Time Video Processing</span>
-                <span>Multi-Sensor Synchronization</span>
-              </div>
             </div>
-            <div class="exp-image">
-              <img
-                src="src_img/project_jetsonAIvision.png"
-                alt="AI Vision Project Image"
-              />
-            </div>
+            <h4>Key Achievements:</h4>
+            <ul>
+              <li>
+                <strong>Achieved</strong> low latency reduction through kernel
+                level tuning.
+              </li>
+              <li>
+                <strong>Improved</strong> frame synchronization precision across
+                multi-camera pipelines using DMA and PTP timestamp alignment.
+              </li>
+              <li>
+                <strong>Developed</strong> modular AI configuration framework
+                enabling dynamic pipeline parameter.
+              </li>
+              <li>
+                <strong>Created</strong> diagnostic utilities and real-time
+                latency tracing, enhancing deployment reliability.
+              </li>
+              <li>
+                <strong>Authored</strong> detailed system integration
+                documentation and deployment guides for global industrial
+                clients.
+              </li>
+            </ul>
           </div>
+        </div>
 
-          <!-- Project 2 -->
-          <div class="experience-item modern">
-            <div class="exp-content">
-              <h3>
-                Edge Computing and Firmware Integration for Smart Manufacturing
-              </h3>
-              <div class="exp-meta">
-                <span><strong>Advantech USA</strong> · Irvine, CA</span>
-                <span>2016 – 2019</span>
+        <div class="experience-item inline-logo">
+          <div class="exp-content">
+            <h3>
+              Edge Computing and Firmware Integration for Smart Manufacturing
+            </h3>
+            <div class="highlight-row">
+              <div class="exp-image">
+                <img
+                  src="src_img/project2.png"
+                  alt="Edge Computing Project Image"
+                  class="highlight-img"
+                />
               </div>
               <p>
                 Developed and deployed embedded firmware and edge computing
                 systems enabling real-time industrial data acquisition and
-                workflow automation. Designed integration layers between PLCs,
-                industrial sensors, and cloud analytics platforms using Modbus,
-                Ethernet/IP, and OPC UA. Implemented edge-to-cloud communication
-                gateways to connect legacy factory controllers, ensuring
-                seamless interoperability. Customized firmware for Advantech
+                workflow automation. Designed integration layers between PLCs
+                and industrial sensors using Modbus, Ethernet/IP and EtherCAT.
+                <br />Implemented connection between edges and controllers
+                ensuring seamless interoperability. Customized firmware for
                 industrial platforms to optimize data throughput and system
                 reliability. Contributed to predictive maintenance architecture
-                by enabling continuous sensor monitoring and event-driven data
-                transmission via MQTT.
+                by enabling continuous sensor monitoring.
               </p>
-              <h4>Key Achievements:</h4>
-              <ul>
-                <li>
-                  Delivered edge-to-cloud architecture enabling real-time data
-                  streaming and remote machine control.
-                </li>
-                <li>
-                  Designed and validated Modbus/Ethernet/IP-based communication
-                  stack for robust industrial connectivity.
-                </li>
-                <li>
-                  Developed automated firmware update and remote diagnostics
-                  system, improving uptime and maintainability.
-                </li>
-                <li>
-                  Ensured secure and fault-tolerant data exchange across hybrid
-                  industrial networks.
-                </li>
-              </ul>
-              <div class="tags">
-                <span>Embedded Linux</span>
-                <span>Modbus RTU/TCP</span>
-                <span>Ethernet/IP</span>
-                <span>OPC UA</span>
-                <span>MQTT</span>
-                <span>Edge Computing</span>
-                <span>Industrial IoT</span>
-                <span>PLC Integration</span>
-                <span>Firmware Development</span>
-                <span>Remote Monitoring</span>
-              </div>
             </div>
-            <div class="exp-image">
-              <img
-                src="src_img/project_edgecomputing.png"
-                alt="Edge Computing Project Image"
-              />
-            </div>
+            <h4>Key Achievements:</h4>
+            <ul>
+              <li>
+                <strong>Delivered</strong> real-time data streaming and remote
+                machine control.
+              </li>
+              <li>
+                <strong>Designed</strong> Ethernet and EtherCAT based
+                communication stack for robust industrial connectivity.
+              </li>
+              <li>
+                <strong>Developed</strong> automated firmware update and remote
+                diagnostics system improving uptime and maintainability.
+              </li>
+              <li>
+                <strong>Ensured</strong> secure and fault-tolerant data exchange
+                across hybrid industrial networks.
+              </li>
+            </ul>
           </div>
+        </div>
 
-          <!-- Project 3 -->
-          <div class="experience-item modern">
-            <div class="exp-content">
-              <h3>
-                Embedded Control Firmware Development for Industrial Automation
-              </h3>
-              <div class="exp-meta">
-                <span><strong>Indesign LLC</strong> · Indianapolis, IN</span>
-                <span>2014 – 2015</span>
+        <div class="experience-item inline-logo">
+          <div class="exp-content">
+            <h3>High-Performance Embedded Devices for Industrial Automation</h3>
+            <div class="highlight-row">
+              <div class="exp-image">
+                <img
+                  src="src_img/project3.png"
+                  alt="Embedded Firmware Project Image"
+                  class="highlight-img"
+                />
               </div>
               <p>
                 Developed and tested embedded firmware for control systems used
-                in industrial automation. Focused on implementing UART, SPI, and
-                I²C communication protocols to ensure seamless interaction
+                in industrial automation. Focused on implementing serial
+                communication protocols to ensure the reliable interaction
                 between microcontrollers, PLC interfaces, and peripheral
-                devices. Collaborated with hardware engineers to design pin
-                mappings, validate I/O functionality, and debug early-stage
-                hardware prototypes using oscilloscopes and logic analyzers.
-                Designed diagnostic routines for memory validation and I/O
-                performance testing, significantly improving firmware
-                reliability and reducing development time.
+                devices. <br />Collaborated with hardware engineers to design
+                pin mappings, validate I/O functionality using oscilloscopes and
+                logic analyzers. Designed diagnostic routines for memory
+                validation and I/O performance testing, significantly improving
+                firmware reliability and reducing development time.
               </p>
-              <h4>Key Achievements:</h4>
-              <ul>
-                <li>
-                  Designed and validated low-level firmware modules enabling
-                  real-time sensor and actuator communication.
-                </li>
-                <li>
-                  Implemented UART/SPI/I²C protocol stack for embedded control
-                  and synchronization across multiple devices.
-                </li>
-                <li>
-                  Built custom testing tools for board-level validation and
-                  power anomaly detection.
-                </li>
-                <li>
-                  Enhanced firmware stability and shortened debugging time by
-                  25% through improved I/O diagnostic routines.
-                </li>
-                <li>
-                  Supported seamless integration between embedded controllers
-                  and industrial PLCs for automation use cases.
-                </li>
-              </ul>
-              <div class="tags">
-                <span>Embedded C</span>
-                <span>UART/SPI/I²C</span>
-                <span>Firmware Validation</span>
-                <span>Hardware Debugging</span>
-                <span>Logic Analyzer</span>
-                <span>Memory & I/O Diagnostics</span>
-                <span>PLC Integration</span>
-                <span>Real-Time Control Systems</span>
-              </div>
             </div>
-            <div class="exp-image">
-              <img
-                src="src_img/project_embeddedfirmware.png"
-                alt="Embedded Firmware Project Image"
-              />
-            </div>
+            <h4>Key Achievements:</h4>
+            <ul>
+              <li>
+                <strong>Designed</strong> and validated firmware modules
+                enabling real time sensor and actuator communication.
+              </li>
+              <li>
+                <strong>Implemented</strong> serial communication protocol stack
+                for embedded control and synchronization across multiple
+                devices.
+              </li>
+              <li>
+                <strong>Built</strong> custom testing tools for board-level
+                validation and power anomaly detection.
+              </li>
+              <li>
+                <strong>Enhanced</strong> firmware stability and shortened
+                debugging time through improved I/O diagnostic routines.
+              </li>
+              <li>
+                <strong>Supported</strong> the reliable integration between
+                embedded controllers and industrial PLCs for automation use
+                cases.
+              </li>
+            </ul>
           </div>
-        </section>
-
-        <!-- Accordion -->
-        <details id="skills" open>
-          <summary>Technical Skills</summary>
-          <div id="skills" class="skills-detailed">
-            <div class="skills-group">
-              <h3>Embedded System Development</h3>
-              <p>
-                <strong>Platforms:</strong> NVIDIA Jetson, ARM Cortex-M/A,
-                Arduino<br />
-                <strong>Operating Systems:</strong> Embedded Linux, FreeRTOS<br />
-                <strong>Programming Languages:</strong> Embedded C/C++, Python,
-                PyQt, Bash Scripting<br />
-                <strong>Real-Time Systems:</strong> Process Scheduling, Memory
-                Management, DMA Data Transfer
-              </p>
-            </div>
-
-            <div class="skills-group">
-              <h3>AI Vision and Multimedia</h3>
-              <p>
-                <strong>AI Vision Systems:</strong> Jetson-based AI Vision,
-                Real-time Video Analytics, Camera Streaming<br />
-                <strong>Tools & Frameworks:</strong> GStreamer, DeepStream SDK,
-                TensorRT, OpenCV<br />
-                <strong>Deep Learning Inference:</strong> TensorRT, AI Model
-                Optimization
-              </p>
-            </div>
-
-            <div class="skills-group">
-              <h3>Edge Computing & Industrial Automation</h3>
-              <p>
-                <strong>Edge Computing:</strong> System Design & Deployment,
-                Workflow Automation, Real-time Data Collection<br />
-                <strong>Industrial Communication Protocols:</strong> Modbus,
-                Ethernet/IP, OPC UA<br />
-                <strong>Remote Monitoring & Control:</strong> Industrial
-                Equipment Monitoring
-              </p>
-            </div>
-
-            <div class="skills-group">
-              <h3>System Optimization & Debugging</h3>
-              <p>
-                <strong>Kernel & BSP Customization:</strong> Linux Kernel
-                Tuning, Multi-Sensor Synchronization<br />
-                <strong>Debugging Tools:</strong> Performance Profiling,
-                Pipeline Latency Tracing, GPU Scheduling Optimization<br />
-                <strong>System Validation:</strong> Debugging Processes,
-                Hardware/Software Interface Testing
-              </p>
-            </div>
-
-            <div class="skills-group">
-              <h3>Hardware Integration</h3>
-              <p>
-                <strong>Communication Protocols:</strong> UART, SPI, I²C, USB,
-                Ethernet<br />
-                <strong>Hardware/Software Collaboration:</strong> Pin Mapping,
-                Data Transfer Synchronization
-              </p>
-            </div>
-          </div>
-        </details>
-
-        <details id="education" open>
-          <summary>Education & Certifications</summary>
-          <div class="skills-detailed">
-            <div class="skills-group">
-              <h3>Education</h3>
-              <p>
-                B.S. in Electrical and Electronic Engineering<br />
-                Texas Tech University, USA (2010–2014)
-              </p>
-            </div>
-
-            <div class="skills-group">
-              <h3>Certifications</h3>
-              <p>
-                <a
-                  href="https://www.testdome.com/certificates/90842d3368314347b6d3fed2327cf972"
-                  target="_blank"
-                >
-                  Embedded Systems – TestDome </a
-                ><br />
-                <a
-                  href="https://www.testdome.com/certificates/093955bb854e4d2d9eb0dc1f0b61f668"
-                  target="_blank"
-                >
-                  Embedded Systems and C – TestDome
-                </a>
-              </p>
-            </div>
-          </div>
-        </details>
-
+        </div>
       </section>
+
+      <details id="skills" open>
+        <summary>Technical Skills</summary>
+        <div class="skills-detailed">
+          <div class="skills-group">
+            <h3>Embedded Platforms & Operating Systems</h3>
+            <p>
+              <strong>Platforms:</strong> NVIDIA Jetson, ARM Cortex-M/A,
+              Arduino<br />
+              <strong>Operating Systems:</strong> Embedded Linux, FreeRTOS,
+              Ubuntu<br />
+            </p>
+            <h3>Programming & Real-Time Systems</h3>
+            <p>
+              <strong>Programming Languages:</strong> Embedded C/C++, PyQt,
+              Java<br />
+              <strong>Real-Time Systems:</strong> Process Scheduling, Memory
+              Management, DMA Data Transfer<br />
+            </p>
+            <h3>AI Vision & Edge Computing</h3>
+            <p>
+              <strong>AI Vision Systems:</strong> Jetson-based AI Vision,
+              Real-time Video Analytics, Camera Streaming<br />
+              <strong>Edge Computing:</strong> System Design, Workflow
+              Automation, Real-time Data Collection<br />
+            </p>
+            <h3>Hardware & System Integration</h3>
+            <p>
+              <strong>Kernel & BSP Customization:</strong> Linux Kernel Tuning,
+              Multi-Sensor Synchronization<br />
+              <strong>Industrial Communication Protocols:</strong> Modbus,
+              Ethernet/IP, EtherCAT<br />
+              <strong>Hardware and Software Collaboration:</strong> Pin Mapping,
+              Data Transfer Synchronization<br />
+            </p>
+          </div>
+        </div>
+      </details>
+
+      <details id="education" open>
+        <summary>Education & Certifications</summary>
+        <div class="skills-detailed">
+          <div class="skills-group">
+            <h3>Education</h3>
+            <p>
+              B.S. in Electrical Engineering<br />
+              Texas Tech University, USA (2008 – 2012)
+            </p>
+            <p>
+              M.S. in Computer Engineering<br />
+              Texas Tech University, USA (2012 – 2014)
+            </p>
+          </div>
+
+          <div class="skills-group">
+            <h3>Certifications</h3>
+            <p>
+              <span class="cert-link" data-img="src_img/test1.png">
+                Embedded Systems
+              </span>
+              <br />
+              <span class="cert-link" data-img="src_img/test2.png">
+                Embedded Systems and C
+              </span>
+            </p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <div id="cert-modal" class="modal">
+      <span class="modal-close">&times;</span>
+      <img id="cert-modal-img" src="" alt="Certification" />
     </div>
 
     <script>
       function scrollToSection(id) {
-        const section = document.getElementById(id);
-        if (section) {
-          section.scrollIntoView({ behavior: "smooth" });
-        }
+        const details = document.getElementById(id);
+        if (!details) return;
+
+        if (!details.open) details.open = true;
+
+        const summary = details.querySelector("summary");
+        const target = summary || details;
+
+        const yOffset = -70;
+        const y =
+          target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+        window.scrollTo({
+          top: y,
+          behavior: "smooth",
+        });
       }
     </script>
 
-    <!-- Lightbox viewer -->
-    <div id="lightbox" class="lightbox">
-      <span class="close-btn">&times;</span>
-      <button class="nav-btn prev-btn">&#10094;</button>
-      <img class="lightbox-img" src="" alt="Project image" />
-      <button class="nav-btn next-btn">&#10095;</button>
+    <div id="imgModal" class="img-modal">
+      <span class="img-close">&times;</span>
+
+      <span id="imgPrev" class="img-nav prev">&#10094;</span>
+      <span id="imgNext" class="img-nav next">&#10095;</span>
+
+      <img class="img-modal-content" id="modalImage" />
     </div>
 
     <script>
-      const images = document.querySelectorAll(".exp-image img");
-      const lightbox = document.getElementById("lightbox");
-      const lightboxImg = document.querySelector(".lightbox-img");
-      const closeBtn = document.querySelector(".close-btn");
-      const prevBtn = document.querySelector(".prev-btn");
-      const nextBtn = document.querySelector(".next-btn");
+      function enableImageZoom(selector) {
+        const images = document.querySelectorAll(selector);
+        const modal = document.getElementById("imgModal");
+        const modalImg = document.getElementById("modalImage");
+        const closeBtn = document.querySelector(".img-close");
+
+        images.forEach((img) => {
+          img.addEventListener("click", () => {
+            modal.style.display = "flex";
+            modalImg.src = img.src;
+          });
+        });
+
+        closeBtn.onclick = () => {
+          modal.style.display = "none";
+        };
+        modal.onclick = (e) => {
+          if (e.target === modal) modal.style.display = "none";
+        };
+      }
+
+      enableImageZoom(".highlight-img");
+    </script>
+
+    <script>
+      document.querySelectorAll(".cert-link").forEach((item) => {
+        item.style.cursor = "pointer";
+        item.addEventListener("click", () => {
+          const imgSrc = item.getAttribute("data-img");
+          const modal = document.getElementById("cert-modal");
+          const modalImg = document.getElementById("cert-modal-img");
+          modalImg.src = imgSrc;
+          modal.style.display = "flex";
+        });
+      });
+
+      document.querySelector(".modal-close").onclick = () => {
+        document.getElementById("cert-modal").style.display = "none";
+      };
+
+      document.getElementById("cert-modal").onclick = (e) => {
+        if (e.target.id === "cert-modal") {
+          e.target.style.display = "none";
+        }
+      };
+    </script>
+    <script>
+      const mobileBtn = document.querySelector(".mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.style.display =
+          mobileMenu.style.display === "flex" ? "none" : "flex";
+      });
+
+      document.querySelectorAll("#mobileMenu button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          mobileMenu.style.display = "none";
+        });
+      });
+      document.addEventListener("click", (e) => {
+        const menu = document.getElementById("mobileMenu");
+        const btn = document.querySelector(".mobile-menu-btn");
+
+        if (!menu || !btn) return;
+
+        const isMenu = menu.contains(e.target);
+        const isButton = btn.contains(e.target);
+
+        if (!isMenu && !isButton) {
+          menu.style.display = "none";
+        }
+      });
+      window.addEventListener("scroll", () => {
+        document.getElementById("mobileMenu").style.display = "none";
+      });
+    </script>
+
+    <script>
+      const galleryImages = Array.from(
+        document.querySelectorAll(".highlight-img")
+      );
 
       let currentIndex = 0;
 
-      images.forEach((img, index) => {
-        img.addEventListener("click", () => {
-          currentIndex = index;
-          openLightbox();
-        });
-      });
+      function openModal(idx) {
+        const modal = document.getElementById("imgModal");
+        const modalImg = document.getElementById("modalImage");
 
-      function openLightbox() {
-        lightbox.style.display = "flex";
-        lightboxImg.src = images[currentIndex].src;
+        currentIndex = idx;
+        modalImg.src = galleryImages[currentIndex].src;
+
+        modal.style.display = "flex";
       }
 
-      closeBtn.addEventListener("click", () => {
-        lightbox.style.display = "none";
+      galleryImages.forEach((img, i) => {
+        img.addEventListener("click", () => openModal(i));
       });
 
-      prevBtn.addEventListener("click", () => {
-        currentIndex = (currentIndex - 1 + images.length) % images.length;
-        lightboxImg.src = images[currentIndex].src;
-      });
+      function showNext() {
+        currentIndex = (currentIndex + 1) % galleryImages.length;
+        modalImage.src = galleryImages[currentIndex].src;
+      }
 
-      nextBtn.addEventListener("click", () => {
-        currentIndex = (currentIndex + 1) % images.length;
-        lightboxImg.src = images[currentIndex].src;
-      });
+      function showPrev() {
+        currentIndex =
+          (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+        modalImage.src = galleryImages[currentIndex].src;
+      }
 
-      lightbox.addEventListener("click", (e) => {
-        if (e.target === lightbox) lightbox.style.display = "none";
-      });
-    </script>
+      document.getElementById("imgNext").onclick = showNext;
+      document.getElementById("imgPrev").onclick = showPrev;
 
-    <script>
-      const overlay = document.getElementById("intro-video-overlay");
-      const video = document.getElementById("intro-video");
+      document.addEventListener("keydown", (e) => {
+        const modal = document.getElementById("imgModal");
+        if (modal.style.display !== "flex") return;
 
-      // Close overlay when clicking outside the video
-      overlay.addEventListener("click", (e) => {
-        if (e.target === overlay) {
-          overlay.style.display = "none";
-          video.pause();
-        }
-      });
-
-      // Optional: automatically close when video ends
-      video.addEventListener("ended", () => {
-        overlay.style.display = "none";
-      });
-    </script>
-
-    <script>
-      const toggleBtn = document.querySelector(".menu-toggle");
-      const menu = document.querySelector(".menu-items");
-
-      toggleBtn.addEventListener("click", () => {
-        menu.classList.toggle("show");
-      });
-
-      // Close menu after selecting a section
-      menu.querySelectorAll("button").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          menu.classList.remove("show");
-        });
+        if (e.key === "ArrowRight") showNext();
+        if (e.key === "ArrowLeft") showPrev();
+        if (e.key === "Escape") modal.style.display = "none";
       });
     </script>
   </body>
